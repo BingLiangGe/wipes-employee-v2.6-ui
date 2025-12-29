@@ -1,0 +1,486 @@
+{
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path": "pages/statitic/index",
+			"style": {
+				"navigationBarTitleText": "数据分析",
+				"navigationStyle": "custom"
+			}
+		}, {
+			"path": "pages/index/msg-detail",
+			"style": {
+				"navigationBarTitleText": "信息详情",
+				"navigationStyle": "custom"
+			}
+		}, {
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/replenishGoods/replenishGoods",
+			"style": {
+				"navigationBarTitleText": "补货",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/my/my",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationStyle": "custom"
+			}
+		}
+	],
+	"subPackages": [{
+			"root": "pageSub",
+			"pages": [
+				// {
+				// 	"path": "cabinetManagement/cabinetManagement",
+				// 	"style": {
+				// 		"navigationBarTitleText": "货柜管理",
+				// 		"enablePullDownRefresh": false,
+				// 		"navigationStyle": "custom"
+				// 	}
+				// },
+				{
+					"path": "containerBindInput/containerBindInput",
+					"style": {
+						"navigationBarTitleText": "货柜绑定",
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path": "replenishmentPoint/replenishmentPoint",
+					"style": {
+						"navigationBarTitleText": "补货点位",
+						"enablePullDownRefresh": false,
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "statitic/transaction",
+					"style": {
+						"navigationBarTitleText": "交易数据详情",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "statitic/sell-transaction",
+					"style": {
+						"navigationBarTitleText": "统计分析",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "factoryTest/factoryTest/factoryTest",
+					"style": {
+						"navigationBarTitleText": "",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "factoryTest/bindCabnite/bindCabnite",
+					"style": {
+						"navigationBarTitleText": "",
+						"enablePullDownRefresh": false,
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "factoryTest/freeCabnite/freeCabnite",
+					"style": {
+						"navigationBarTitleText": "",
+						"enablePullDownRefresh": false,
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "restock-list/restock-list",
+					"style": {
+						"navigationBarTitleText": "补货清单",
+						"enablePullDownRefresh": false,
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "restock-item-list/restock-item-list",
+					"style": {
+						"navigationBarTitleText": "",
+						"enablePullDownRefresh": false,
+						"navigationStyle": "custom"
+					}
+				},
+				// {
+				// 	"path": "view-container/view-container",
+				// 	"style": {
+				// 		"navigationBarTitleText": "查看货柜",
+				// 		"enablePullDownRefresh": false
+				// 	}
+				// },
+				{
+					"path": "container-info/container-info",
+					"style": {
+						"navigationBarTitleText": "货柜信息",
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path": "my-container/my-container",
+					"style": {
+						"navigationBarTitleText": "我的货柜",
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path": "protocol/protocol",
+					"style": {
+						"navigationBarTitleText": "用户协议",
+						"navigationStyle": "custom"
+					}
+				}, {
+					"path": "scanError/scanError",
+					"style": {
+						"navigationBarTitleText": "扫码结果",
+						"enablePullDownRefresh": false,
+						"navigationStyle": "custom"
+					}
+				}
+			]
+		},
+		{
+			"root": "commonSub",
+			"pages": [{
+					"path": "login/login",
+					"style": {
+						"navigationBarTitleText": "",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "desk",
+					"style": {
+						"enablePullDownRefresh": false,
+						"navigationBarTitleText": "工作台",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "cash/cash",
+					"style": {
+						"enablePullDownRefresh": false,
+						"navigationBarTitleText": "资金管理"
+					}
+
+				},
+				{
+					"path": "cashList/cashList",
+					"style": {
+						"enablePullDownRefresh": false,
+						"navigationBarTitleText": "提现"
+					}
+
+				},
+				{
+					"path": "cash/cash-success",
+					"style": {
+						"enablePullDownRefresh": false,
+						"navigationBarTitleText": "提现结果"
+					}
+				
+				},
+				{
+					"path": "site-manage/site-list",
+					"style": {
+						"enablePullDownRefresh": false,
+						"navigationBarTitleText": "网点管理"
+					}
+
+				},
+				{
+					"path": "site-manage/site-info",
+					"style": {
+						"enablePullDownRefresh": false,
+						"navigationBarTitleText": "网点详情",
+						"navigationStyle": "custom"
+					}
+
+				},
+				{
+					"path": "location-manage/location-list",
+					"style": {
+						"enablePullDownRefresh": false,
+						"navigationBarTitleText": "点位管理"
+					}
+				
+				},
+				{
+					"path": "location-manage/location-info",
+					"style": {
+						"enablePullDownRefresh": false,
+						"navigationBarTitleText": "点位详情",
+						"navigationStyle": "custom"
+					}
+				
+				},
+				{
+					"path": "productTemp-manage/productTemp-list",
+					"style": {
+						"enablePullDownRefresh": false,
+						"navigationBarTitleText": "商品模板"
+					}
+				
+				},
+				{
+					"path": "productTemp-manage/productTemp-info",
+					"style": {
+						"enablePullDownRefresh": false,
+						"navigationBarTitleText": "模板详情",
+						"navigationStyle": "custom"
+					}
+				
+				},
+				{
+					"path": "container-play/container-edit",
+					"style": {
+						"enablePullDownRefresh": false,
+						"navigationBarTitleText": "货柜操作",
+						"navigationStyle": "custom"
+					}
+				
+				},
+				{
+					"path": "container-play/container-record",
+					"style": {
+						"enablePullDownRefresh": false,
+						"navigationBarTitleText": "查看记录"
+					}
+				
+				},
+				{
+					"path": "container-play/record-list",
+					"style": {
+						"enablePullDownRefresh": false,
+						"navigationBarTitleText": "货柜记录",
+						"navigationStyle": "custom"
+					}
+				
+				},
+				{
+					"path": "container-play/changeTemp",
+					"style": {
+						"enablePullDownRefresh": false,
+						"navigationBarTitleText": "更换模版",
+						"navigationStyle": "custom"
+					}
+				
+				},
+				{
+					"path": "update-product/update-product",
+					"style": {
+						"enablePullDownRefresh": false,
+						"navigationBarTitleText": "批量换商品",
+						"navigationStyle": "custom"
+					}
+				
+				},
+				{
+					"path": "replace-code/replace-code",
+					"style": {
+						"navigationBarTitleText": "更换二维码",
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path": "sub-acconut/sub-list",
+					"style": {
+						"enablePullDownRefresh": false,
+						"navigationBarTitleText": "子账户"
+					}
+				
+				},
+				{
+					"path": "sub-acconut/sub-info",
+					"style": {
+						"enablePullDownRefresh": false,
+						"navigationBarTitleText": "子账户编辑",
+						"navigationStyle": "custom"
+					}
+				
+				},
+				{
+					"path": "update-product/s-container-list",
+					"style": {
+						"enablePullDownRefresh": false,
+						"navigationBarTitleText": "选择货柜",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "edit-psd/edit-psd",
+					"style": {
+						"enablePullDownRefresh": false,
+						"navigationBarTitleText": "修改密码",
+						"navigationStyle": "custom"
+					}
+				
+				},
+				{
+					"path": "product/viewProduct",
+					"style": {
+						"navigationBarTitleText": "查看商品",
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path": "product/detail",
+					"style": {
+						"navigationBarTitleText": "商品详情",
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path": "product/set-site-price",
+					"style": {
+						"navigationBarTitleText": "网点定价",
+						"navigationStyle": "custom",
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path": "product/select-site-list",
+					"style": {
+						"navigationBarTitleText": "选择网点",
+						"navigationStyle": "custom",
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path": "order/index",
+					"style": {
+						"navigationBarTitleText": "订单管理",
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path": "order/detail",
+					"style": {
+						"navigationBarTitleText": "订单详情"
+					}
+				},
+				{
+					"path" : "staff/staff",
+					"style" : 
+					{
+						"navigationBarTitleText" : "员工管理",
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path" : "staff/create",
+					"style" : 
+					{
+						"navigationBarTitleText" : "",
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path" : "replenish-goods/replenish-goods",
+					"style" : 
+					{
+						"navigationBarTitleText" : "补货",
+						"navigationStyle": "custom",
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path" : "wallet-inquire/wallet-inquire",
+					"style" : 
+					{
+						"enablePullDownRefresh": false,
+						"navigationBarTitleText": "钱包查询"
+					}
+				},
+				{
+					"path" : "wallet/wallet",
+					"style" : 
+					{
+						"enablePullDownRefresh": false,
+						"navigationBarTitleText": ""
+					}
+				},
+				{
+					"path" : "location-manage/container",
+					"style" : 
+					{
+						"enablePullDownRefresh": false,
+						"navigationBarTitleText": "点位货柜"
+					}
+				},
+				{
+					"path" : "msg/index",
+					"style" : 
+					{
+						"enablePullDownRefresh": false,
+						"navigationStyle": "custom",
+						"navigationBarTitleText": "消息通知"
+					}
+				},
+				{
+					"path": "page-reload/page-reload",
+					"style": {
+						"navigationBarTitleText": "",
+						"enablePullDownRefresh": false,
+						"navigationStyle": "custom"
+					}
+				}
+				
+			]
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#fff",
+		"backgroundColor": "#F8F8F8",
+		"usingComponents": {
+			"privacy": "/wxcomponents/privacy/privacy"
+		}
+	},
+	"tabBar": {
+		"color": "#bbbbbb",
+		"selectedColor": "#ff6a00",
+		"backgroundColor": "#fff",
+		"borderStyle": "black",
+		"height": "70px",
+		"list": [{
+				"pagePath": "pages/statitic/index",
+				"text": "数据",
+				"iconPath": "/static/img/tar/statitic.png",
+				"selectedIconPath": "/static/img/tar/statitic-selected.png"
+			},
+			{
+				"pagePath": "pages/replenishGoods/replenishGoods",
+				"text": "补货",
+				"iconPath": "/static/img/tar/scan-1.png",
+				"selectedIconPath": "/static/img/tar/scan-selected-1.png"
+			},
+			{
+				"pagePath": "pages/index/index",
+				"text": "通知",
+				"iconPath": "/static/img/tar/message.png",
+				"selectedIconPath": "/static/img/tar/message-selected.png"
+			},
+			{
+				"pagePath": "pages/my/my",
+				"text": "我的",
+				"iconPath": "/static/img/tar/my.png",
+				"selectedIconPath": "/static/img/tar/my-selected.png"
+			}
+		]
+	}
+}
